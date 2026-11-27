@@ -21,16 +21,16 @@ interface Project {
 }
 
 const featuredProject: Project = {
-  slug: "beembai",
-  company: "Omyann Technologies",
-  title: "Beembai",
+  slug: "snoopa",
+  company: "Lawjun Labs",
+  title: "Snoopa",
   description:
-    "A premium curated e-commerce marketplace for thoughtfully selected lifestyle essentials, electronics, and home goods. Built with multi-vendor storefronts, dynamic category curation, and a streamlined shopping experience.",
-  image: "/images/projects/beembai.png",
-  icon: "/images/projects/beembai-icon.png",
-  stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-  liveUrl: "https://beembai.com/",
-  githubUrl: "https://github.com/lawrencejr5/beembai",
+    "A conversational AI agent that tracks the topics you care about. From injury reports to market shifts, Snoopa monitors the front page of the web 24/7 and pings you the moment something changes. Don't search — just snoop.",
+  image: "/images/projects/snoopa_1.png",
+  icon: "/images/projects/snoopa-icon.png",
+  stack: ["React Native", "Convex"],
+  liveUrl: "https://snoopa.lawjun.ng/",
+  githubUrl: "https://github.com/lawrencejr5/snoopa",
 };
 
 const otherProjects: Project[] = [
@@ -59,16 +59,16 @@ const otherProjects: Project[] = [
     githubUrl: "https://github.com/lawrencejr5/habibee",
   },
   {
-    slug: "snoopa",
-    company: "Lawjun Labs",
-    title: "Snoopa",
+    slug: "beembai",
+    company: "Omyann Technologies",
+    title: "Beembai",
     description:
-      "A conversational AI agent that tracks the topics you care about. From injury reports to market shifts, Snoopa monitors the front page of the web 24/7 and pings you the moment something changes. Don't search — just snoop.",
-    image: "/images/projects/snoopa_1.png",
-    icon: "/images/projects/snoopa-icon.png",
-    stack: ["React Native", "Convex"],
-    liveUrl: "https://snoopa.lawjun.ng/",
-    githubUrl: "https://github.com/lawrencejr5/snoopa",
+      "A premium curated e-commerce marketplace for thoughtfully selected lifestyle essentials, electronics, and home goods. Built with multi-vendor storefronts, dynamic category curation, and a streamlined shopping experience.",
+    image: "/images/projects/beembai.png",
+    icon: "/images/projects/beembai-icon.png",
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+    liveUrl: "https://beembai.com/",
+    githubUrl: "https://github.com/lawrencejr5/beembai",
   },
   {
     slug: "9jablogue",
